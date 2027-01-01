@@ -510,6 +510,8 @@ this function."
 
 (defun sisyphus--bump-copyright-file (file)
   (sisyphus--with-file file
+    (make-local-variable 'copyright-update)
+    (make-local-variable 'copyright-query)
     (let ((copyright-update t)
           (copyright-query nil))
       (copyright-update))))
