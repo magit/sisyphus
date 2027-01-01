@@ -1,18 +1,18 @@
 ;;; sisyphus.el --- Create releases of Emacs packages  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2022-2026 Jonas Bernoulli
+;; Copyright (C) 2022-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.sisyphus@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/magit/sisyphus
 ;; Keywords: git tools vc
 
-;; Package-Version: 1.0.0
+;; Package-Version: 1.0.1
 ;; Package-Requires: (
 ;;     (emacs   "31.1")
 ;;     (compat  "31.1")
 ;;     (cond-let "1.1")
 ;;     (llama    "1.0")
-;;     (magit    "4.7"))
+;;     (magit    "4.8"))
 
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
