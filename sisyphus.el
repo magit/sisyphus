@@ -195,7 +195,8 @@ but lacks the expected entry, add a stub and abort.
 Update the version string in libraries, test files, manuals authored in
 Org mode files, and the constant `PACKAGE-version'.
 
-Also bump dependencies as for `sisyphus-bump-package-requires'.
+Also bump dependencies as for `sisyphus-bump-package-requires' and
+copyright years as for `sisyphus-bump-copyright'.
 
 Initiate a commit, allowing the user to confirm the changes and to
 change the commit message.  Once they confirm create the commit and an
@@ -208,6 +209,7 @@ If this is not enough, consider advising `sisyphus-list-libraries',
   (interactive (list (sisyphus--read-version)))
   (magit-with-toplevel
     (let ((magit-inhibit-refresh t))
+      (sisyphus--bump-copyright)
       (sisyphus--bump-changelog version)
       (sisyphus--bump-version version))
     (if nocommit
